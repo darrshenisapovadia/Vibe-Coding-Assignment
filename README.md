@@ -1,16 +1,46 @@
-# React + Vite
+📝 Task Board – FastAPI + React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, minimal full-stack Task Board application built using Python (FastAPI) and React (Vite + Tailwind CSS).
+The app demonstrates structured backend APIs, frontend–backend integration, and a polished UI — all within a tight timebox.
 
-Currently, two official plugins are available:
+🚀 Live Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 App URL:
+https://cf54a673-9dac-4b32-90ac-9796d7ab7c0b-00-1esexvs2z724n.sisko.replit.dev/
 
-## React Compiler
+🎯 Features
+➕ Add tasks
+✅ Mark tasks as completed
+🗑 Delete tasks
+📊 Live progress indicator (% completed)
+🎨 Clean, minimal dark UI
+⚡ Real-time updates via API calls
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧠 Unique Touch
+Dynamic progress bar that updates instantly based on completed tasks
+Strike-through animation for completed items
+Backend serves the React build directly (single unified app)
 
-## Expanding the ESLint configuration
+🛠 Tech Stack
+Backend (Python)
+FastAPI
+Pydantic (data validation)
+Uvicorn (ASGI server)
+In-memory storage (runtime only)
+Frontend
+React (Vite)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚙️ How It Works
+React UI sends requests to backend APIs
+FastAPI handles:
+Validation
+Business logic
+State management
+React build is served directly by FastAPI in production
+App runs as a single deployable unit
+
+
+
+Tailwind CSS
+
+Fetch API for backend integration
