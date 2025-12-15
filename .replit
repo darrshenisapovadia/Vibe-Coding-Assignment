@@ -1,0 +1,55 @@
+entrypoint = "main.py"
+modules = ["python-3.11"]
+
+[nix]
+channel = "stable-25_05"
+
+[unitTest]
+language = "python3"
+
+[gitHubImport]
+requiredFiles = [".replit", "replit.nix"]
+
+[deployment]
+run = ["python3", "main.py"]
+deploymentTarget = "cloudrun"
+
+[agent]
+expertMode = true
+
+[workflows]
+
+[[workflows.workflow]]
+name = "Shell "
+mode = "sequential"
+author = 51411672
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash"
+
+[[workflows.workflow]]
+name = "Shell"
+mode = "sequential"
+author = 51411672
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash"
+
+[[workflows.workflow]]
+name = "Shell2"
+mode = "sequential"
+author = 51411672
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "bash"
+
+[[ports]]
+localPort = 5173
+externalPort = 5173
+
+[[ports]]
+localPort = 8000
+externalPort = 80
